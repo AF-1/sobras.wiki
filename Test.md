@@ -1,0 +1,4 @@
+# Test
+
+<details><summary>»**How do I transition from the old Dynamic Playlists 3 version (before the name change) to the new one?**«<br>»**I have 2 Dynamic Playlists v*3* plugins installed now.**«<br>»**The dynamic playlists I've added to LMS favorites don't work anymore.**«</summary>
+*Dynamic Playlists 3* has changed its (internal) name. LMS considers it a different plugin now.<br>Therefore you'll have to uninstall any previous version of DPL and then install the latest *Dynamic Playlists **3*** version from the LMS main repository (plugin library).<br>Before uninstalling it I recommend taking a screenshot of your plugin settings to make restoring them easier afterwards.<br>And since it's a "different" plugin you'll have to remove any playlists you've added to LMS favorites and add them again. Sorry for the inconvenience.</details><br><br>
