@@ -1,8 +1,8 @@
 ## Manual installation
 
-If you want to test a new _patch_ that hasn't made it into a release version yet or you need to install a _previous_ version you'll have to install your plugin **manually**.
+To **manually** install an LMS plugin hosted on GitHub:
 
-* Go to _LMS > Settings > Plugins_ and **un**install the _currently installed_ version of the plugin.
+* Go to _LMS > Settings > Plugins_ and **un**install the _currently installed_ version of the plugin, if applicable.
 
 * Download the latest GitHub version of the plugin by clicking on the _green **Code** button_ and **download the zip** archive.
 
@@ -11,7 +11,7 @@ If you want to test a new _patch_ that hasn't made it into a release version yet
     * **macOS**: /Users/yourusername/Library/Application Support/Squeezebox/Plugins
     * **Windows**: C:\Program Files (x86)\Squeezebox\server\Plugins
 
-* Extract the plugin folder from the archive and move it to the correct LMS folder for plugins.
+* Extract the downloaded archive and move the folder (named after the plugin) to the correct LMS folder for plugins..
 
 * Restart LMS.
 <br><br><br>
