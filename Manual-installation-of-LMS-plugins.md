@@ -1,5 +1,3 @@
-## Manual installation
-
 To **manually** install an LMS plugin hosted on GitHub:
 
 * Go to _LMS > Settings > Plugins_ and **un**install the _currently installed_ version of the plugin, if applicable.
