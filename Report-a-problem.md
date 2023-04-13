@@ -18,7 +18,7 @@ You can report your problem on GitHub or on the LMS forum.<br>
 
 Regardless, please **provide as much information as possible in your problem report**.
 
-The **information required for quick troubleshooting** can be found either in the *GitHub Bug Report template* or in the *problem report template below*. Being too verbose is not a bad thing here.
+⚠️ The **information required for quick troubleshooting** can be found either in the *GitHub Bug Report template* or in the *problem report template below*. Being too verbose is not a bad thing here.
 <br><br>
 
 
@@ -26,12 +26,12 @@ The **information required for quick troubleshooting** can be found either in th
 
 Each GitHub repository has a section where **issues** (i.e. problems) can be added, discussed, categorized, and fixed. Users can search for (fixed) issues and track the progress of the issue fix using labels.
 
-When you decide to **create a new issue**, you need to use the **Bug Report *template*** which will show you what kind of information to include.
+⚠️ When you decide to **create a new issue** on GitHub, you need to ➡️ use the **Bug Report *template*** ⬅️ in GitHub's issue section which will show you what kind of information to include.
 <br><br>
 
 ### LMS forum
 
-If you prefer to post your problem report on the LMS forum, please use the **problem report template *below*** to include all **required** information.
+⚠️ If you prefer to post your problem report on the LMS forum, ️️you need to ➡️ use the **problem report template *below*** ⬅️ to include all **required** information.
 <br><br><br>
 
 
