@@ -38,7 +38,7 @@ Each GitHub repository has a section where **issues** (i.e. problems) can be add
 ----------
 <br>
 
-# 🔴 Problem report template - what to include in a problem report 🔴
+# 🔴 Problem report template - what to include in a problem report
 <br>
 
 ### DESCRIBE THE BUG
