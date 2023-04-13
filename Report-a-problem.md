@@ -26,12 +26,12 @@ Regardless, please **provide as much information as possible in your problem rep
 
 Each GitHub repository has a section where **issues** (i.e. problems) can be added, discussed, categorized, and fixed. Users can search for (fixed) issues and track the progress of the issue fix using labels.
 
-⚠️ When you decide to **create a new issue** on GitHub, you need to ➡️ use the **Bug Report *template*** ⬅️ in GitHub's issue section which will show you what kind of information to include.
+⚠️ When you decide to **create a new issue** on GitHub, you need to ➡️ use the **Bug Report *template*** ⬅️❗️ in GitHub's issue section which will show you what kind of information to include.
 <br><br>
 
 ### LMS forum
 
-⚠️ If you prefer to post your problem report on the LMS forum, ️️you need to ➡️ use the **problem report template *below*** ⬅️ to include all **required** information.
+⚠️ If you prefer to post your problem report on the LMS forum, ️️you need to ➡️ use the **problem report template *below*** ⬅️❗️ to include all **required** information.
 <br><br><br>
 
 
