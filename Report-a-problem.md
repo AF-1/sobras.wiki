@@ -1,15 +1,6 @@
-## First checks
+## Checklist
 
-- Are you using the [**latest LMS version**](https://downloads.slimdevices.com/nightly/)? If not, please update and see if the problem persists.
-
-- Does this [plugin's **GitHub repository**](https://github.com/AF-1/) have a ***FAQ*** section? If so, please skim the questions to see if your question is answered there.
-
-- Has this problem been reported and fixed before? Please search (the *support thread* for this plugin on) the *LMS forum* **and** the ***old* issues** section of the [plugin's **GitHub repository**](https://github.com/AF-1/).
-
-- Does LMS have read/write permissions (755) for folders it needs to access? If not, try setting the correct permissions. Or try to mount your network share with NFS.
-
-- If the problem occurs with a specific web skin/controller (e.g. Material), please check whether it also occurs when using other web skins/controllers (e.g. LMS default skin).
-
+❗️ **Please take a quick look at [**this checklist**](https://github.com/AF-1/sobras/wiki/Checklist-to-eliminate-common-causes-of-LMS-(plugin)-problems) to eliminate common causes of LMS (plugin) problems. Thank you.**
 <br><br><br>
 
 ## Where to report problems
@@ -22,16 +13,10 @@ Regardless, please **provide as much information as possible in your problem rep
 <br><br>
 
 
-### GitHub
-
-Each GitHub repository has a section where **issues** (i.e. problems) can be added, discussed, categorized, and fixed. Users can search for (fixed) issues and track the progress of the issue fix using labels.
-
-⚠️ When you decide to **create a new issue** on GitHub, you need to ➡️ use the **Bug Report *template*** ⬅️❗️ in GitHub's issue section which will show you what kind of information to include.
+* **GitHub**<br><br>Each GitHub repository has a section where **issues** (i.e. problems) can be added, discussed, categorized, and fixed. Users can search for (fixed) issues and track the progress of the issue fix using labels.<br><br>⚠️ If you decide to **create a new issue** on GitHub, ➡️ use the **Issue Report *template*** ⬅️❗️ in the issue section of the plugin's GitHub repository which will show you what kind of information to include.
 <br><br>
 
-### LMS forum
-
-⚠️ If you prefer to post your problem report on the LMS forum, ️️you need to ➡️ use the **problem report template *below*** ⬅️❗️ to include all **required** information.
+* **LMS forum**<br><br>⚠️ If you prefer to post your problem report on the LMS forum, ️️you need to ➡️ use the **problem report template *below*** ⬅️❗️ to include all **required** information.
 <br><br><br>
 
 
@@ -85,7 +70,7 @@ If the issue involves **files created by a plugin**, please **attach those files
 * Web skin/controller:     Examples: LMS Default, Material, jivelite (= piCorePlayer, SqueezePlay, Touch, Radio)
 * Browser (version):
 
-
+If the problem occurs with a specific web skin/controller (e.g. Material), please check whether it also occurs when using other web skins/controllers (e.g. LMS default skin).
 
 <br><br>
 ### SCREENSHOTS
