@@ -12,7 +12,7 @@
 
 <br><br><br>
 
-## Report problems
+## Where to report problems
 
 You can report your problem on GitHub or on the LMS forum.<br>
 
