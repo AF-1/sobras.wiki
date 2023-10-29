@@ -24,7 +24,7 @@ Regardless, please *provide as much information as possible in your problem repo
 <br>
 
 # 🔴 Problem report template (LMS forum) 🔴
-## What information to include in a problem report
+## What to include in a problem report
 <br>
 
 ### DESCRIBE THE BUG
