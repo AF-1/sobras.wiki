@@ -7,7 +7,7 @@
 
 ## Where to report problems
 
-You can report your problem on `GitHub` or (in the support thread for this plugin/applet) on the `LMS forum`<br>using the `problem report template` below for the *LMS forum* or the `Issue Report template` on *GitHub*.<br>
+You can report your problem on `GitHub` or (in the support thread for the plugin/applet) on the `LMS forum`<br>using the `problem report template` below for the *LMS forum* or the `Issue Report template` on *GitHub*.<br>
 
 Regardless, please *provide as much information as possible in your problem report*. Being too verbose is not a bad thing here.
 <br><br>
