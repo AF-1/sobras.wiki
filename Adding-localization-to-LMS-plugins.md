@@ -6,4 +6,4 @@ The **strings.txt** file in the plugin folder contains all localizable strings. 
 * Some of these strings are supposed to be used with different UIs: my tests usually cover the LMS *default* skin, *Material* skin, 
 *piCorePlayer* (or any other jivelite player like *SqueezePlay*) and maybe some ip3k player like *Boom* if applicable.
 
-* Please leave *(multiple) blank lines* (used to visually delineate different parts) as they are.
+* If you find *(multiple) blank lines* in the **strings.txt** file, please leave them as they are. I use them to visually delineate different parts.
