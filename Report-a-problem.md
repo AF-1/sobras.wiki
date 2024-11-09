@@ -1,22 +1,30 @@
 ## Checklist
 <br>
 
-> ❗️ **Please take a quick look at [**this checklist**](https://github.com/AF-1/sobras/wiki/Checklist-to-eliminate-common-causes-of-LMS-(plugin)-problems) to eliminate common causes of LMS problems. Thank you.**
+> ❗️ First, **please take a quick look at [**this checklist**](https://github.com/AF-1/sobras/wiki/Checklist-to-eliminate-common-causes-of-LMS-(plugin)-problems) to eliminate common causes of LMS problems. Thank you.**
 
 <br>
 
 ## Where to report problems
 
-You can report your problem on `GitHub` or (in the support thread for the plugin/applet) on the `LMS forum`<br>using the `problem report template` below for the *LMS forum* or the `Issue Report template` on *GitHub*.<br>
+You can report your problem
+
+   * on `GitHub` using the `Issue Report template` or
+
+   * in the support thread for the plugin/applet on the `LMS forum` using the `problem report template` below.<br>
 
 Regardless, please *provide as much information as possible in your problem report*. Being too verbose is not a bad thing here.
 <br><br>
 
 
-* `GitHub`<br><br>Each GitHub repository has a section where **issues** (i.e. problems) can be added, discussed, categorized, and fixed. Users can search for (fixed) issues and track the progress of the issue fix using labels.<br><br>If you decide to **create a new issue** on GitHub, ➡️ use the `Issue Report template` ⬅️❗️ in the *issue* section of the plugin's GitHub repository.
+### GitHub
+
+Each GitHub repository has a section where **issues** (i.e. problems) can be added, discussed, categorized, and fixed. Users can search for (fixed) issues and track the progress of the issue fix using labels.<br><br>If you decide to **create a new issue** on GitHub, ➡️ use the `Issue Report template` ⬅️❗️ in the *issue* section of the plugin's GitHub repository.
 <br><br>
 
-* `LMS forum`<br><br>If you prefer to post your problem report on the LMS forum, ️️please <br>➡️ stick to the `problem report template` *below* ⬅️❗️ to include all **required** information.
+### LMS forum
+
+If you prefer to post your problem report on the LMS forum, ️️please ➡️ stick to the `problem report template` *below* ⬅️❗️ to include all **required** information.
 <br><br><br>
 
 
@@ -49,7 +57,7 @@ A clear and concise description of what you expected to happen.
 ### VERSION INFO
 * LMS version:
 * OS (version):
-* Plugin version:
+* Plugin or applet version:
 * Web skin/controller:     Examples: LMS Default, Material, jivelite (= piCorePlayer, SqueezePlay, Touch, Radio)
 * Browser (version):
 
@@ -64,6 +72,13 @@ If the problem occurs with a specific web skin/controller (e.g. Material), pleas
 
 * **Alternatively**, **attach the complete LMS server log file** and don't forget to *add the **time stamp** of when the problem occurred*.
 
+* `Applets`: please check the **log files on the device** that runs the applet:
+
+   * *piCorePlayer* jivelite log file path: `/var/log/pcp_jivelite.log` 
+
+   * SB *Touch* / SB *Radio* log file path: `/var/log/messages`
+
+   > On some devices logs may be cleared after a reboot. You'd need to check them before.
 
 <br><br>
 ### SCREENSHOTS
