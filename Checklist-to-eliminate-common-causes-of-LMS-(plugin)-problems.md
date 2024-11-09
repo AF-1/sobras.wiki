@@ -4,7 +4,7 @@
 
 - If the `server log` has error messages that include _“can't access/create“:_ Does LMS have read/write permissions (755) for folders it needs to access? If not, try setting the correct permissions. If you're mounting a network share, try to mount it with NFS instead of Samba.<br>
 
-- You see a `Bad repository [URL to a plugin's repo update file] - 404 Not Found` error message at the top of the *LMS* > *Settings* > *Plugins* page.<br>The URL of the repository may have changed or no longer exists. You can correct or remove it in the **Additional Repositories** section at the bottom of the page.
+- You see a `Bad repository [URL to a plugin's repo update file] - 404 Not Found` error message at the top of the *LMS* > *Settings* > *Manage Plugins* page.<br>The URL of the repository may have changed or no longer exists. You can correct or remove it in the **Additional Repositories** section at the bottom of the page.
 
 - Have you tried the most frequently recommended tips?
     - Server restart
