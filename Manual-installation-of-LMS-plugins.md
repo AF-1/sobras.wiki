@@ -14,12 +14,13 @@ To **manually** install an LMS plugin hosted on GitHub:
 
       * another whose path contains `server`. This is for pre-installed LMS plugins only. Do **NOT** move plugins here.
 
-      * and the last and **correct** one whose path often contains the same path as the `Preferences Folder` and ends e.g. in `Plugins`. In this case the `Plugins` folder for manual installations and the `Preferences Folder` have the *same parent* folder.<br><br>💡 Even if the name or path of this folder is (slightly) different on your OS, it should be the one whose path does **not** contain `InstalledPlugins` or `server`. So this is the Plugins folder you need.
+      * and the last and **correct** one whose path often (but not always) contains the same path as the `Preferences Folder` and ends e.g. in `Plugins`. In this case the `Plugins` folder for manual installations and the `Preferences Folder` have the *same parent* folder.<br><br>💡 Even if the name or path of this folder is (slightly) different on your OS, it should be the one whose path does **not** contain `InstalledPlugins` or `server`. So this is the Plugins folder you need.
 
       * *Examples* of LMS plugin folder paths for **manual installation** of plugins (no guarantees):
          * **piCorePlayer**: /usr/local/slimserver/Plugins
          * **macOS**: /Users/yourusername/Library/Application Support/Squeezebox/Plugins
          * **Windows**: C:\Program Files (x86)\Squeezebox\server\Plugins
+         * **Docker**: [config folder]/cache/Plugins (see [this page](https://hub.docker.com/r/lmscommunity/lyrionmusicserver) for details)
 
 * Extract the downloaded archive and move the folder (named after the plugin) to the correct `Plugins` folder.
 
