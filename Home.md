@@ -1,8 +1,5 @@
 <br>
 
-## [Problem report template AKA what to include in a problem report](https://github.com/AF-1/sobras/wiki/Report-a-problem)
-<br>
-
 ## [Manual installation of LMS plugins](https://github.com/AF-1/sobras/wiki/Manual-installation-of-LMS-plugins)
 <br>
 
