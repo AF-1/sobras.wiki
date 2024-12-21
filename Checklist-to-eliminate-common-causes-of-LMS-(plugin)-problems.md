@@ -6,8 +6,6 @@
 
 - You see a `Bad repository [URL to a plugin's repo update file] - 404 Not Found` error message at the top of the *LMS* > *Settings* > *Manage Plugins* page.<br>The URL of the repository may have changed or no longer exists. You can correct or remove it in the **Additional Repositories** section at the bottom of the page.
 
-- If it is a **UI / display problem**, do you see the problem with **all** web skins? If it's happens only with a particular web skin, contact its developer.
-
 - If the problem concerns **local library tracks**, have you checked the tags of the corresponding audio files? For example: Do they have MusicBrainz ID tags? Does removing some tags (of a test track) solve the problem?
 
 - Have you tried the most frequently recommended tips?
