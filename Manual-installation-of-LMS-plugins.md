@@ -22,6 +22,8 @@ To **manually** install an LMS plugin hosted on GitHub:
          * **Windows**: C:\Program Files (x86)\Squeezebox\server\Plugins
          * **Docker**: [config folder]/cache/Plugins (see [this page](https://hub.docker.com/r/lmscommunity/lyrionmusicserver) for details)
 
+         ⚠️ With the release of LMS 9, folder names like `SqueezeBox` and `slimserver` may be replaced with `Lyrion` eventually.
+
 * Extract the downloaded archive and move the folder (named after the plugin) to the correct `Plugins` folder.
 
 * Restart LMS.
