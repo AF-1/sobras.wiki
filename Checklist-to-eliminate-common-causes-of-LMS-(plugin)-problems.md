@@ -14,7 +14,7 @@
     - Server restart
     - Wiping your LMS database (*“Clear library and rescan everything“*)
     - Clearing your browser cache and reloading the page if your issue is related to web skins
-    - Updating to the [**latest LMS version**](https://lyrion.org/lms-server-repository/) to see if the problem persists
+    - Updating to the [**latest *Stable Nightly Build* version**](https://lyrion.org/lms-server-repository/) of LMS to see if the problem persists
     - Updating to the latest *plugin/applet* version
     - Un- and then reinstalling the plugin or applet
 
