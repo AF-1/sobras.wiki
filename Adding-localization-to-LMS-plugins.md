@@ -11,8 +11,8 @@ The **strings.txt** file in the plugin folder contains all localizable strings.<
 
 * Avoid potentially _problematic characters_:<br>
     - Try not to use the [**double**](https://www.fileformat.info/info/unicode/char/0022/index.htm) quote character (quotation mark) in your translated strings. You can use the [*double quotation mark*](https://www.fileformat.info/info/unicode/char/201d/index.htm) instead. If the [**single**](https://www.fileformat.info/info/unicode/char/27/index.htm) quote character (apostrophe) causes problems, use the [*right single quotation mark*](https://www.fileformat.info/info/unicode/char/2019/index.htm).<br>
-    - Avoid (special) characters that are used as [**metacharacters**](https://en.wikipedia.org/wiki/Metacharacter) in programming languages (Perl), regex or SQLite.
+    - Avoid (special) characters that are used as [**metacharacters**](https://en.wikipedia.org/wiki/Metacharacter) in Perl, regex, SQLite, Javascript or HTML.
 
-* If there are already several localizations, the English (EN) localization is the _authoritative_ one.
+* Even if there are already other localizations, always use the English (EN) localization as the source for your translation.
 
 * Please take your time, esp. if there are many strings to translate. You can use regex or AI to find (spelling) errors before you submit.
