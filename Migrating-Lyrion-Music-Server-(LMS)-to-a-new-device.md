@@ -1,5 +1,3 @@
-# Migrating Lyrion Music Server (LMS) to a new device
-
 This page is about moving an existing Lyrion Music Server (LMS) installation to a different machine - new NAS, new Raspberry Pi, new OS, whatever. It assumes you already have LMS installed and running on the *target* device (same or newer version recommended) and just want to bring over your library metadata, ratings, play counts, favorites and settings from the *source* device.
 
 > [!NOTE]
@@ -95,7 +93,7 @@ If a file only ever gets *written* by a scan or by normal server operation and i
 | `server.prefs` | Core server settings (media folders, players, behavior settings, etc.). |
 | `plugin/` (subfolder) | Per-plugin settings/preferences. |
 | `virtualLibraries.prefs` | Virtual Library definitions, if you use them. |
-| Plugin-specific subfolders (e.g. `RatingsLight/`, `AlternativePlayCount/`, `DPL-custom-lists`, `DynamicPlaylistCreator/`, `VirtualLibraryCreator/`) | Plugin-private data and settings. |
+| Plugin-specific data subfolders (e.g. `RatingsLight/`, `AlternativePlayCount/`, `DPL-custom-lists`, `DynamicPlaylistCreator/`, `VirtualLibraryCreator/`) | Plugin-private data and settings. |
 | `log.conf` | Logging configuration. |
 
 <br>
