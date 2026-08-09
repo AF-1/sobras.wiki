@@ -3,6 +3,9 @@
 ## [Manual installation of LMS plugins](https://github.com/AF-1/sobras/wiki/Manual-installation-of-LMS-plugins)
 <br>
 
+## [Restoring backups across operating systems](https://github.com/AF-1/sobras/wiki/Restoring-backups-across-operating-systems)
+<br>
+
 ## [Add translation/localization to LMS plugins](https://github.com/AF-1/sobras/wiki/Adding-localization-to-LMS-plugins)
 <br>
 
