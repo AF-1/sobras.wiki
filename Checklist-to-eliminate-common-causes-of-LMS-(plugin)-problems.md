@@ -18,4 +18,6 @@
 
 - If the problem concerns **local library tracks**, have you checked the tags of the corresponding audio files? For example: Do they have MusicBrainz ID tags? Does removing some tags (of a test track) solve the problem?
 
+- If tracks from a media folder you deactivated (but didn't delete) reappear after a full rescan: check whether a stored playlist elsewhere in your library still references those files. LMS re-adds tracks it finds via a playlist regardless of whether their folder is an active media folder.
 
+- If two tracks show linked/identical play count, rating or other statistics: check whether they share the same MusicBrainz Track ID (`musicbrainz_id` in the `tracks` table). LMS can treat same-MBID tracks as related, which may cause their statistics to appear linked or fail to reconnect correctly after a rescan.
