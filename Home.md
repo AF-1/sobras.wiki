@@ -1,5 +1,8 @@
 <br>
 
+## [External API Overview](https://github.com/AF-1/sobras/wiki/External-API-Overview)
+<br>
+
 ## [Manual installation of LMS plugins](https://github.com/AF-1/sobras/wiki/Manual-installation-of-LMS-plugins)
 <br>
 
