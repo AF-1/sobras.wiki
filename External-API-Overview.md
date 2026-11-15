@@ -1,20 +1,24 @@
-This page is the entry point to the external APIs of my LMS plugins. Each plugin documents its API on its own wiki page.
+This page is the entry point to the external API commands of those of my Lyrion Music Server plugins that offer at least one. Some plugins offer only a few commands. Each plugin documents its commands on its own wiki page.
 
-<br>
+## Recommended: check availability first
 
-## Calling a command
+Before using a plugin command, you can check if it is available with the `can` query. This tells you if the plugin is installed and the command exists on this server.
 
-Commands are called like any other LMS command, e.g. via JSON-RPC (`POST http://<server>:9000/jsonrpc.js`):
-
-~~~json
-{"id": 1, "method": "slim.request", "params": ["<player id or - >", ["<command>", "<param1>", "<param2>", "<key>:<value>"]]}
-~~~
-
-Example, Ratings Light: set a track's rating to 80 (= 4 stars on the 0-100 scale):
+General form (JSON-RPC, `POST http://<server>:9000/jsonrpc.js`):
 
 ~~~json
-{"id": 1, "method": "slim.request", "params": ["<player id>", ["ratingslight", "setratingpercent", "123", "80"]]}
+{"id": 1, "method": "slim.request", "params": ["-", ["can", "<command>", "<subcommand>", "?"]]}
 ~~~
+
+Example, Ratings Light, checking for the command `ratingslight setratingpercent`:
+
+~~~json
+{"id": 1, "method": "slim.request", "params": ["-", ["can", "ratingslight", "setratingpercent", "?"]]}
+~~~
+
+If the command is available, the response contains `"_can": 1`, otherwise `"_can": 0`.
+
+## Plugins with at least one external API command+
 
 <br>
 
