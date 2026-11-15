@@ -1,5 +1,3 @@
-# Plugin APIs for app developers
-
 This page is the entry point to the external APIs of my LMS plugins. Each plugin documents its API on its own wiki page.
 
 <br>
