@@ -29,7 +29,7 @@ If the command is available, the response contains `"_can": 1`, otherwise `"_can
 - [Custom Skip](https://github.com/AF-1/lms-customskip/wiki#external-api)
 - [Dynamic Playlists](https://github.com/AF-1/lms-dynamicplaylists/wiki/External-API)
 - [PotPourri](https://github.com/AF-1/lms-potpourri/wiki/External-API) (soon)
-- [Ratings Light](https://github.com/AF-1/lms-ratingslight/wiki/External-API) (soon)
+- [Ratings Light](https://github.com/AF-1/lms-ratingslight/wiki/External-API)
 
 <br>
 
