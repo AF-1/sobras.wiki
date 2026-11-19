@@ -24,7 +24,7 @@ If the command is available, the response contains `"_can": 1`, otherwise `"_can
 
 ## Plugins with at least one external API command
 
-- [Alternative Play Count](https://github.com/AF-1/lms-alternativeplaycount/wiki/External-API) (soon)
+- [Alternative Play Count](https://github.com/AF-1/lms-alternativeplaycount/wiki/External-API)
 - [Context Stats](https://github.com/AF-1/lms-contextstats/wiki/External-API) (soon)
 - [Custom Skip](https://github.com/AF-1/lms-customskip/wiki#external-api)
 - [Dynamic Playlists](https://github.com/AF-1/lms-dynamicplaylists/wiki/External-API)
