@@ -22,7 +22,7 @@ If the command is available, the response contains `"_can": 1`, otherwise `"_can
 
 <br>
 
-## Plugins with at least one external API command
+## Plugins with external API commands
 
 - [Alternative Play Count](https://github.com/AF-1/lms-alternativeplaycount/wiki/External-API)
 - [Context Stats](https://github.com/AF-1/lms-contextstats/wiki/External-API) (soon)
